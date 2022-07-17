@@ -96,9 +96,13 @@ $ cd darumaya.github.io
 $ bundle install
 ```
 
+- 2022年7月16日
 - Mac OS 12.4で試したところ、エラーが。。以下参照しているが、まだ解決できない。
 - https://minpro.net/pod-install-illegal-instruction
 - アプリストアからXcodeのインストールを試してみる
+- https://qiita.com/touta/items/7b1f94213067b4188286　で解決！
+- sudo gem install ffi -- --enable-libffi-alloc　と入力するだけでした。
+
 
 ### 3.2. npm系のツールのインストール
 
